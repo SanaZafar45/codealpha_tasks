@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SONORA - Music Player</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+  <nav class="site-nav">
+    <ul class="nav-left">
+      <li class="brand"><img src="images/logo.png" alt="SONORA logo"> SONORA</li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#" id="searchButton"><i class="fa fa-search"></i> Search</a></li>
+    </ul>
+    <ul class="nav-right" id="navAccount">
+      <li><a href="signup.html" class="signup-link">Sign Up</a></li>
+      <li><a href="login.html" class="login-link">Login</a></li>
+    </ul>
+  </nav>
+
+  <div class="search-container" id="searchContainer">
+    <i class="fa fa-search"></i>
+    <input type="search" id="searchInput" placeholder="Search songs or artists..." autocomplete="off">
+    <button id="closeSearch" aria-label="Close search"><i class="fa fa-times"></i></button>
+  </div>
+
+  <main class="main-container">
+    <aside class="trending-songs">
+      <div class="sidebar-heading">
+        <h1 id="songsHeading">Songs</h1>
+        <button id="showAllButton" class="show-all-button" type="button">Show All</button>
+      </div>
+      <div class="songList-Container" id="songListContainer"></div>
+      <p class="no-results" id="noResults">No songs found.</p>
+    </aside>
+
+    <section class="songs">
+      <section class="popular-artists">
+        <h1>Popular Artists</h1>
+        <div class="artist-container">
+          <button class="artist-card" type="button" data-artist="The Weeknd">
+            <img src="images/The weekend.jpg" alt="The Weeknd">
+            <h3>The Weeknd</h3><p>Artist</p>
+          </button>
+          <button class="artist-card" type="button" data-artist="Atif Aslam">
+            <img src="images/Atif Aslam.jpg" alt="Atif Aslam">
+            <h3>Atif Aslam</h3><p>Artist</p>
+          </button>
+          <button class="artist-card" type="button" data-artist="Arijit Singh">
+            <img src="images/Arijit Singh.jpg" alt="Arijit Singh">
+            <h3>Arijit Singh</h3><p>Artist</p>
+          </button>
+        </div>
+      </section>
+
+      <section class="your-recent-rotation">
+        <h1>Your Recent Rotation</h1>
+        <p>Listen to your favorite music again.</p>
+        <div class="recent-container" id="recentContainer">
+          <p class="recent-empty">Play a song and it will appear here.</p>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="bottom-player">
+    <div class="songInfo">
+      <img id="currentSongImage" src="images/img1.png" alt="Album cover">
+      <div class="song-details">
+        <span id="currentSongName">Select a song</span>
+        <small id="currentArtistName">SONORA</small>
+      </div>
+    </div>
+
+    <div class="player-center">
+      <div class="icons">
+        <button id="previousButton" aria-label="Previous song"><i class="fa fa-step-backward"></i></button>
+        <button id="playButton" aria-label="Play"><i class="fa fa-play-circle"></i></button>
+        <button id="nextButton" aria-label="Next song"><i class="fa fa-step-forward"></i></button>
+      </div>
+      <div class="progress-area">
+        <span id="currentTime">0:00</span>
+        <input type="range" id="myProgressBar" min="0" max="100" value="0" aria-label="Song progress">
+        <span id="totalDuration">0:00</span>
+      </div>
+    </div>
+
+    <button class="expand-player" id="openNowPlaying" aria-label="Open now playing">
+      <i class="fa fa-expand"></i>
+    </button>
+  </footer>
+
+  <div class="signup-overlay" id="signupPopup" aria-hidden="true">
+    <div class="signup-popup">
+      <button class="popup-close" id="closePopup" aria-label="Close">
+        <i class="fa fa-times"></i>
+      </button>
+      <div class="popup-image">
+        <img id="popupSongImage" src="images/img1.png" alt="Album cover">
+      </div>
+      <div class="popup-content">
+        <h1>Start listening with a<br>free SONORA account</h1>
+        <a href="signup.html" class="popup-signup-btn">Sign up free</a>
+        <p>Already have an account? <a href="login.html">Log in</a></p>
+      </div>
+    </div>
+    <button class="popup-close-bottom" id="closePopupBottom">Close</button>
+  </div>
+
+  <div class="now-playing-overlay" id="nowPlayingOverlay" aria-hidden="true">
+    <button class="now-playing-close" id="closeNowPlaying">
+      <i class="fa fa-times"></i> Close
+    </button>
+    <div class="now-playing-content">
+      <div class="now-playing-top">
+        <img id="largeSongImage" src="images/img1.png" alt="Album artwork">
+        <div class="now-playing-details">
+          <p>NOW PLAYING</p>
+          <h1 id="largeSongName">Song Name</h1>
+          <h3 id="largeArtistName">Artist Name</h3>
+        </div>
+      </div>
+      <section class="lyrics-section">
+        <h2>Lyrics</h2>
+        <div id="lyricsContent" class="lyrics-content">
+          <p>Lyrics are not available for this song yet.</p>
+          <p class="lyrics-note">Add lyrics you have permission to use in script.js.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <audio id="audioPlayer" preload="metadata"></audio>
+  <script src="./js/script.js"></script>
+  <script src="account-ui.js"></script>
+</body>
+</html>

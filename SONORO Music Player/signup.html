@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - SONORA</title>
+  <link rel="stylesheet" href="./css/signup.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body class="auth-page">
+  <a class="auth-brand" href="index.html">
+    <!-- <img src="images/logo.png" alt="SONORA logo"> SONORA -->
+  </a>
+
+  <main class="auth-container">
+    <section class="auth-box">
+      <i class="fa fa-spotify spotify-icon"></i>
+
+      <h1>Create your account</h1>
+      <p>Join SONORA and enjoy your favorite music.</p>
+
+      <form id="signupForm">
+        <label for="signupName">Full name</label>
+        <div class="input-box">
+          <i class="fa fa-user"></i>
+          <input type="text" id="signupName" placeholder="Full name" autocomplete="name" required>
+        </div>
+
+        <label for="signupEmail">Email address</label>
+        <div class="input-box">
+          <i class="fa fa-envelope"></i>
+          <input type="email" id="signupEmail" placeholder="Email address" autocomplete="email" required>
+        </div>
+
+        <label for="signupPassword">Password</label>
+        <div class="input-box">
+          <i class="fa fa-lock"></i>
+          <input type="password" id="signupPassword" placeholder="At least 6 characters" minlength="6" autocomplete="new-password" required>
+        </div>
+
+        <button type="submit" class="auth-btn">Create Account</button>
+      </form>
+
+      <p id="signupMessage" class="form-message" role="status"></p>
+
+      <p class="auth-link">
+        Already have an account? <a href="login.html">Log in</a>
+      </p>
+
+      <a class="back-link" href="index.html">← Back to home</a>
+    </section>
+  </main>
+
+  <script src="./js/auth.js"></script>
+</body>
+</html>

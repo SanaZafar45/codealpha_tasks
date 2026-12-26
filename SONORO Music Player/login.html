@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - SONORA</title>
+  <link rel="stylesheet" href="./css/login.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body class="auth-page">
+  <a class="auth-brand" href="index.html">
+    <!-- <img src="images/logo.png" alt="SONORA logo"> SONORA -->
+  </a>
+
+  <main class="auth-container">
+    <section class="auth-box">
+      <i class="fa fa-spotify spotify-icon"></i>
+
+      <h1>Welcome back</h1>
+      <p>Log in to continue listening.</p>
+
+      <form id="loginForm">
+        <label for="loginEmail">Email address</label>
+        <div class="input-box">
+          <i class="fa fa-envelope"></i>
+          <input type="email" id="loginEmail" placeholder="Email address" autocomplete="email" required>
+        </div>
+
+        <label for="loginPassword">Password</label>
+        <div class="input-box">
+          <i class="fa fa-lock"></i>
+          <input type="password" id="loginPassword" placeholder="Your password" autocomplete="current-password" required>
+        </div>
+
+        <button type="submit" class="auth-btn">Log In</button>
+      </form>
+
+      <p id="loginMessage" class="form-message" role="status"></p>
+
+      <p class="auth-link">
+        Don't have an account? <a href="signup.html">Sign up</a>
+      </p>
+
+      <a class="back-link" href="index.html">← Back to home</a>
+    </section>
+  </main>
+
+  <script src="./js/auth.js"></script>
+</body>
+</html>
